@@ -1,9 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <title>Input Validation</title>
-    <link rel="stylesheet" href="index.css"/>
+    <link rel="stylesheet" href="index.css" />
 </head>
+
 <body>
     <header>Input Validation</header>
     <section>
@@ -11,21 +13,21 @@
         <div class="grid">
             <div>
                 <label>First Name*</label>
-                <input type="text" placeholder="Enter First Name" id="firstName"/>
+                <input type="text" placeholder="Enter First Name" id="firstName" />
             </div>
             <div>
                 <label>Last Name*</label>
-                <input type="text" placeholder="Enter Last Name" id="lastName"/>
+                <input type="text" placeholder="Enter Last Name" id="lastName" />
             </div>
         </div>
         <div class="grid">
             <div>
                 <label>Email ID*</label>
-                <input type="text" placeholder="Enter Email Id" id="emailid"/>
+                <input type="text" placeholder="Enter Email Id" id="emailid" />
             </div>
             <div>
                 <label>Phone Number*</label>
-                <input type="number" placeholder="Enter Phone Number" id="phone"/>
+                <input type="number" placeholder="Enter Phone Number" id="phone" />
             </div>
         </div>
         <div class="grid">
@@ -45,17 +47,17 @@
             </div>
             <div>
                 <label>Date Of Birth*</label>
-                <input type="date" placeholder="Enter Date of Birth" id="dob"/>
+                <input type="date" placeholder="Enter Date of Birth" id="dob" />
             </div>
         </div>
         <div class="grid">
             <div>
                 <label>Password*</label>
-                <input type="password" placeholder="Enter Password" id="password"/>
+                <input type="password" placeholder="Enter Password" id="password" />
             </div>
             <div>
                 <label>Confirm Password*</label>
-                <input type="password" placeholder="Re-Enter Password" id="confirmpassword"/>
+                <input type="password" placeholder="Re-Enter Password" id="confirmpassword" />
             </div>
         </div>
         <div class="terms">
@@ -67,7 +69,7 @@
     <footer>Designed By Mun Mun Nayak. Copyright @ 2025 All rights reserved.</footer>
 </body>
 <script>
-    function register(){
+    function register() {
         firstName.style.border = "";
         lastName.style.border = "";
         emailid.style.border = "";
@@ -76,54 +78,49 @@
         dob.style.border = "";
         password.style.border = "";
         confirmpassword.style.border = "";
-        if(firstName.value == ""){
+        if (firstName.value == "") {
             firstName.style.border = "1px solid black";
-        firstName.focus(); ///place cursor
-        return;
+            firstName.focus(); ///place cursor
+            return;
         }
-        if(lastName.value == ""){
+        if (lastName.value == "") {
             lastName.style.border = "1px solid black";
             lastName.focus();
             return;
         }
-        if(emailid.value == "")
-        {
+        if (emailid.value == "") {
             emailid.style.border = "1px solid black";
             emailid.focus();
             return;
         }
-        if(phone.value == ""){
+        if (phone.value == "") {
             phone.style.border = "1px solid black";
             phone.focus();
             return;
         }
-        if(country.value == "")
-        {
+        if (country.value == "") {
             country.style.border = "1px solid black";
             country.focus();
             return;
         }
-        if(dob.value == "")
-        {
+        if (dob.value == "") {
             dob.style.border = "1px solid black";
             dob.focus();
             return;
         }
-        if(password.value.length < 8)
-        {
+        if (password.value.length < 8) {
             password.style.border = "1px solid black";
             password.focus();
             alert("Password must contain 8 char");
             return;
         }
-        if(confirmpassword.value != password.value)
-        {
+        if (confirmpassword.value != password.value) {
             confirmpassword.style.border = "1px solid black";
             confirmpassword.focus();
             alert("Password mis-matched");
             return;
         }
-        if(!terms.checked){
+        if (!terms.checked) {
             alert("Accept terms and conditions");
             terms.focus();
             return;
@@ -131,4 +128,5 @@
         alert("New account has been created");
     }
 </script>
+
 </html>
